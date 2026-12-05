@@ -914,56 +914,12 @@
     }
   },
   {
-    "artist": {
-      "artist_optin_show_phone_number": false,
-      "facebook_page_url": "",
-      "id": "15590844",
-      "image_url": "https://photos.bandsintown.com/large/24393107.jpeg",
-      "links": [
-        {
-          "type": "website",
-          "url": "https://pondeli18-00.cz"
-        },
-        {
-          "type": "spotify",
-          "url": "https://open.spotify.com/artist/6xrIkbgOW7H5TlZ9T7Iuel"
-        },
-        {
-          "type": "itunes",
-          "url": "https://music.apple.com/us/artist/1811039645"
-        },
-        {
-          "type": "instagram",
-          "url": "https://www.instagram.com/pondeli_18_00/"
-        },
-        {
-          "type": "facebook",
-          "url": "https://www.facebook.com/pondeli18.00"
-        },
-        {
-          "type": "youtube",
-          "url": "https://www.youtube.com/channel/UC7hlq-qY-BP0sDxEM0HveSw"
-        }
-      ],
-      "mbid": "",
-      "name": "Pondělí 18:00",
-      "options": {
-        "display_listen_unit": false
-      },
-      "show_multi_ticket": true,
-      "support_url": "",
-      "thumb_url": "https://photos.bandsintown.com/thumb/24393107.jpeg",
-      "tracker_count": 7,
-      "tracking": [],
-      "upcoming_event_count": 2,
-      "url": "https://www.bandsintown.com/a/15590844?came_from=267&app_id=edbcb8045f7ebcadf842d9e6bd826357"
-    },
     "artist_id": "15590844",
     "bandsintown_plus": false,
     "datetime": "2026-12-04T21:00:00",
-    "datetime_display_rule": "datetime",
+    "datetime_display_rule": "date",
     "description": "",
-    "ends_at": "2026-12-04T23:30:00",
+    "ends_at": "",
     "festival_datetime_display_rule": "",
     "festival_end_date": "",
     "festival_start_date": "",
@@ -976,14 +932,14 @@
     "on_sale_datetime": "",
     "presale": "",
     "sold_out": false,
-    "starts_at": "2026-12-04T21:00:00",
-    "title": "Vánoční koncert s kapelou DiscoBalls",
+    "starts_at": "",
+    "title": "",
     "url": "https://www.bandsintown.com/e/109124300?app_id=edbcb8045f7ebcadf842d9e6bd826357&came_from=267&utm_medium=api&utm_source=public_api&utm_campaign=event",
     "venue": {
-      "city": "Hlavní Město Praha",
+      "city": "Hlavní město Praha",
       "country": "Czechia",
       "latitude": "50.0868438",
-      "location": "Hlavní město Praha, Czechia",
+      "location": "",
       "longitude": "14.4456743",
       "name": "Vánoční koncert s kapelou DiscoBalls",
       "postal_code": "130 00",
