@@ -948,6 +948,40 @@
     }
   },
   {
+    "artist_id": "15590844",
+    "bandsintown_plus": false,
+    "datetime": "2027-01-23T18:00:00",
+    "datetime_display_rule": "datetime",
+    "description": "",
+    "ends_at": "2027-01-23T23:30:00",
+    "festival_datetime_display_rule": "",
+    "festival_end_date": "",
+    "festival_start_date": "",
+    "free": false,
+    "id": "109157883",
+    "lineup": [
+      "Pondělí 18:00"
+    ],
+    "offers": [],
+    "on_sale_datetime": "",
+    "presale": "",
+    "sold_out": false,
+    "starts_at": "2027-01-23T18:00:00",
+    "title": "Maturitní Ples Euroškola",
+    "url": "https://www.bandsintown.com/e/109157883?app_id=edbcb8045f7ebcadf842d9e6bd826357&came_from=267&utm_medium=api&utm_source=public_api&utm_campaign=event",
+    "venue": {
+      "city": "Česká Lípa 1",
+      "country": "Czechia",
+      "latitude": "50.6804717",
+      "location": "Česká Lípa 1, Czechia",
+      "longitude": "14.5324973",
+      "name": "Maturitní Ples Euroškola",
+      "postal_code": "470 01",
+      "region": "",
+      "street_address": "Kozákova 1433"
+    }
+  },
+  {
     "artist": {
       "artist_optin_show_phone_number": false,
       "facebook_page_url": "",
@@ -994,35 +1028,41 @@
     },
     "artist_id": "15590844",
     "bandsintown_plus": false,
-    "datetime": "2027-01-23T18:00:00",
+    "datetime": "2027-01-16T19:00:00",
     "datetime_display_rule": "datetime",
     "description": "",
-    "ends_at": "2027-01-23T23:30:00",
+    "ends_at": "2027-01-16T23:00:00",
     "festival_datetime_display_rule": "",
     "festival_end_date": "",
     "festival_start_date": "",
     "free": false,
-    "id": "109157883",
+    "id": "109212748",
     "lineup": [
       "Pondělí 18:00"
     ],
-    "offers": [],
+    "offers": [
+      {
+        "status": "available",
+        "type": "Tickets",
+        "url": "https://www.bandsintown.com/t/109212748?app_id=edbcb8045f7ebcadf842d9e6bd826357&came_from=267&utm_medium=api&utm_source=public_api&utm_campaign=ticket"
+      }
+    ],
     "on_sale_datetime": "",
     "presale": "",
     "sold_out": false,
-    "starts_at": "2027-01-23T18:00:00",
-    "title": "Maturitní Ples Euroškola",
-    "url": "https://www.bandsintown.com/e/109157883?app_id=edbcb8045f7ebcadf842d9e6bd826357&came_from=267&utm_medium=api&utm_source=public_api&utm_campaign=event",
+    "starts_at": "2027-01-16T19:00:00",
+    "title": "Koncert s CHLEB!K a Kapela s Hajzlíkem",
+    "url": "https://www.bandsintown.com/e/109212748?app_id=edbcb8045f7ebcadf842d9e6bd826357&came_from=267&utm_medium=api&utm_source=public_api&utm_campaign=event",
     "venue": {
-      "city": "Česká Lípa 1",
+      "city": "Hlavní město Praha",
       "country": "Czechia",
-      "latitude": "50.6804717",
-      "location": "Česká Lípa 1, Czechia",
-      "longitude": "14.5324973",
-      "name": "Maturitní Ples Euroškola",
-      "postal_code": "470 01",
+      "latitude": "50.0982511",
+      "location": "Hlavní město Praha, Czechia",
+      "longitude": "14.4051512",
+      "name": "Koncert s CHLEB!K a Kapela s Hajzlíkem",
+      "postal_code": "160 00",
       "region": "",
-      "street_address": "Kozákova 1433"
+      "street_address": "Pod kaštany 183/3"
     }
   }
 ]
