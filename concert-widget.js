@@ -1,6 +1,6 @@
 // ====== CONFIG ======
 const EVENTS_URL = "/data/events.json";
-const PAST_CONCERTS_OFFSET = 32;
+const PAST_CONCERTS_OFFSET = 33;
 
 // ====== LANGUAGE DETECTION ======
 const LANGUAGE = /^\/en(?:\/|$)/.test(window.location.pathname)
